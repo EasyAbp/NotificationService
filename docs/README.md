@@ -79,6 +79,31 @@ await distributedEventBus.PublishAsync(
 
 ![Notifications](/docs/images/Notifications.png)
 
+## Delete Old Notifications
+
+Notifications are kept forever by default. To delete the old ones, set a retention period in the application that should run the cleanup:
+
+```csharp
+Configure<NotificationServiceOptions>(options =>
+{
+    options.NotificationRetentionPeriod = TimeSpan.FromDays(180);
+});
+```
+
+A background worker then runs about one minute after the application starts, and once a day after that. It cleans the host database and the databases of all tenants:
+
+* It deletes a notification when its `CompletionTime` is older than the period, whether it succeeded or failed. A notification without a `CompletionTime` is still pending and is never deleted.
+* It keeps a notification as long as another one refers to it with `RetryForNotificationId`.
+* It deletes a notification info when it is older than the period and no notification uses it any more.
+* **The rows are permanently deleted**, not soft-deleted, and no entity events are published for them.
+* A zero or negative period throws an exception when the application starts.
+
+Notes:
+
+* If you run more than one instance, configure a [distributed lock provider](https://abp.io/docs/latest/framework/infrastructure/distributed-locking). The default one works only within a single process.
+* The worker does not run if `AbpBackgroundWorkerOptions.IsEnabled` is `false`. With the Hangfire or Quartz integration, the scheduler decides when the daily run starts.
+* The cleanup needs the EF Core integration, since the MongoDB package does not implement the repositories yet.
+
 ## Providers
 
 * Mailing
