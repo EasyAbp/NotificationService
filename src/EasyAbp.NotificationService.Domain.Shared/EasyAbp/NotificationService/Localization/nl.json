@@ -1,0 +1,27 @@
+{
+  "culture": "nl",
+  "texts": {
+    "Details": "Details",
+    "Permission:Notification": "Melding",
+    "Permission:Manage": "Beheren",
+    "Menu:NotificationService": "Meldingenservice",
+    "Menu:Notification": "Melding",
+    "Notification": "Melding",
+    "NotificationId": "ID",
+    "NotificationUserId": "ID van ontvanger",
+    "NotificationUserName": "Ontvanger",
+    "NotificationNotificationInfoId": "ID van meldingsinformatie",
+    "NotificationNotificationMethod": "Meldingsmethode",
+    "NotificationSuccess": "Geslaagd",
+    "NotificationCreationTime": "Aangemaakt",
+    "NotificationCreatorId": "Maker",
+    "NotificationCompletionTime": "Voltooid",
+    "NotificationFailureReason": "Reden van mislukking",
+    "NotificationRetryForNotificationId": "ID van oorspronkelijke melding",
+    "NotificationProperties": "Eigenschappen",
+    "CreateNotification": "Nieuw",
+    "EditNotification": "Bewerken",
+    "NotificationDeletionConfirmationMessage": "Weet u zeker dat u melding {0} wilt verwijderen?",
+    "SuccessfullyDeleted": "Verwijderd"
+  }
+}

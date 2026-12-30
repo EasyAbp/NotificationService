@@ -1,0 +1,27 @@
+{
+  "culture": "fr",
+  "texts": {
+    "Details": "Détails",
+    "Permission:Notification": "Notification",
+    "Permission:Manage": "Gérer",
+    "Menu:NotificationService": "Service de notifications",
+    "Menu:Notification": "Notification",
+    "Notification": "Notification",
+    "NotificationId": "ID",
+    "NotificationUserId": "ID du destinataire",
+    "NotificationUserName": "Destinataire",
+    "NotificationNotificationInfoId": "ID des informations de notification",
+    "NotificationNotificationMethod": "Méthode de notification",
+    "NotificationSuccess": "Réussie",
+    "NotificationCreationTime": "Créée le",
+    "NotificationCreatorId": "Créateur",
+    "NotificationCompletionTime": "Terminée le",
+    "NotificationFailureReason": "Motif de l'échec",
+    "NotificationRetryForNotificationId": "ID de la notification d'origine",
+    "NotificationProperties": "Propriétés",
+    "CreateNotification": "Nouveau",
+    "EditNotification": "Modifier",
+    "NotificationDeletionConfirmationMessage": "Voulez-vous vraiment supprimer la notification {0} ?",
+    "SuccessfullyDeleted": "Supprimé avec succès"
+  }
+}
